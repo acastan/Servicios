@@ -98,7 +98,7 @@ tags: #FpInfor #AsixMp08 #AsirMp08 #SmxMp07 #SmrMp07
 
   * [Servidor web (ejercicio)](web/Ejercicio%205%20-%20Servidor%20web.md)
 
-  * [Servidor web (solución)](web/Ejercicio%205%20-%20Servidor%20web%20-%20soluci%C3%B3n.pdf)
+  * [Servidor web (solución)](web/Ejercicio%205%20-%20Servidor%20web%20-%20soluci%C3%B3n.md)
 
   * [Optimizar LAMP (muy antiguo)](web/Tuning%20LAMP.pdf)
 
